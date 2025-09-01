@@ -1,0 +1,13 @@
+# Local build outputs / temp
+/out
+/.repo
+*.o
+*.so
+*.intermediates
+*.ninja
+*.log
+*.tmp
+*~
+.DS_Store
+.idea/
+.vscode/

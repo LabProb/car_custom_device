@@ -1,0 +1,2 @@
+# custom service contexts
+my_service    u:object_r:my_service_service:s0

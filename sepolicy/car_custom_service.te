@@ -1,0 +1,5 @@
+type car_custom_service, domain;
+allow car_custom_service self:process fork;
+allow car_custom_service system_server:service_manager find;
+allow car_custom_service hwservicemanager:service_manager find;
+allow car_custom_service logd:logger write;

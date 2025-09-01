@@ -1,0 +1,4 @@
+BOARD_VENDOR := custom
+BOARD_PLATFORM := generic
+TARGET_ARCH := arm64
+TARGET_ARCH_VARIANT := armv8-a

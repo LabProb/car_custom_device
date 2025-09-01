@@ -1,0 +1,8 @@
+on boot
+    start car_custom_service
+
+service car_custom_service /system/bin/car_custom_service
+    class main
+    user system
+    group system
+    oneshot

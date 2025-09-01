@@ -1,0 +1,9 @@
+on boot
+    service car_custom_service /system/bin/car_custom_service
+        class main
+        user system
+        group system graphics
+        capabilities BLOCK_SUSPEND WAKE_ALARM
+
+on property:sys.boot_completed=1
+    write /sys/class/graphics/fb0/blank 0
